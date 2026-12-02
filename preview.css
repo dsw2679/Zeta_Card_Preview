@@ -1,0 +1,96 @@
+#zeta-opening-preview {
+  all: initial;
+  position: fixed;
+  z-index: 2147483646;
+  display: block;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(42em, calc(100% - 16px));
+  padding: 6px;
+  color: #f4f1fa;
+  color-scheme: dark;
+  font: 400 14px/1.52 system-ui, "Malgun Gothic", sans-serif;
+  overflow-wrap: anywhere;
+  text-align: left;
+  pointer-events: auto;
+}
+
+#zeta-opening-preview .zop-box {
+  box-sizing: border-box;
+  max-height: calc(100dvh - 28px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 14px 16px 15px;
+  border: 1px solid #55495e;
+  border-radius: 14px;
+  background: #242127;
+  box-shadow: 0 8px 28px #0007;
+}
+
+#zeta-opening-preview .zop-heading {
+  color: #dac6ff;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+#zeta-opening-preview .zop-episode {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+#zeta-opening-preview .zop-scene,
+#zeta-opening-preview .zop-line {
+  margin: 0;
+}
+
+#zeta-opening-preview .zop-scene {
+  margin-top: 8px;
+  color: #e1dce6;
+}
+
+#zeta-opening-preview .zop-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#zeta-opening-preview .zop-avatar {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#zeta-opening-preview .zop-speech {
+  min-width: 0;
+}
+
+#zeta-opening-preview .zop-box > :first-child {
+  margin-top: 0;
+}
+
+#zeta-opening-preview .zop-byline {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+#zeta-opening-preview .zop-kind {
+  color: #c1b8ca;
+  font-size: 11px;
+}
+
+#zeta-opening-preview .zop-name {
+  display: block;
+  color: #e2d1ff;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+#zeta-opening-preview .zop-line {
+  margin-top: 2px;
+  color: #faf7fe;
+}
